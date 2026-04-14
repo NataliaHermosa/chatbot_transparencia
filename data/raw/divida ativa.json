@@ -1,0 +1,7 @@
+{
+  "url": "https://www.transparencia.matasaojao.ba.gov.br/divida ativa",
+  "caminho": "/divida ativa",
+  "status": "erro",
+  "conteudo": "",
+  "erro": "HTTPSConnectionPool(host='www.transparencia.matasaojao.ba.gov.br', port=443): Max retries exceeded with url: /divida%20ativa (Caused by NameResolutionError(\"HTTPSConnection(host='www.transparencia.matasaojao.ba.gov.br', port=443): Failed to resolve 'www.transparencia.matasaojao.ba.gov.br' ([Errno 11001] getaddrinfo failed)\"))"
+}

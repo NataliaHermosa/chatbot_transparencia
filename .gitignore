@@ -1,0 +1,33 @@
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+
+# Arquivos sensíveis
+.env
+.env.local
+
+# Vectorstore (embeddings - NÃO SUBIR)
+data/vectorstore/
+*.faiss
+*.pkl
+
+# Processed
+data/processed/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db

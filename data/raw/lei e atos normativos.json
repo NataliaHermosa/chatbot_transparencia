@@ -1,0 +1,7 @@
+{
+  "url": "https://www.transparencia.matasaojao.ba.gov.br/lei e atos normativos",
+  "caminho": "/lei e atos normativos",
+  "status": "erro",
+  "conteudo": "",
+  "erro": "HTTPSConnectionPool(host='www.transparencia.matasaojao.ba.gov.br', port=443): Max retries exceeded with url: /lei%20e%20atos%20normativos (Caused by NameResolutionError(\"HTTPSConnection(host='www.transparencia.matasaojao.ba.gov.br', port=443): Failed to resolve 'www.transparencia.matasaojao.ba.gov.br' ([Errno 11001] getaddrinfo failed)\"))"
+}

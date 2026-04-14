@@ -1,0 +1,183 @@
+{
+  "portal_base": "https://transparencia.matadesaojoao.ba.gov.br/",
+  "categorias": {
+    "receitas": {
+      "descricao": "Consulta de receitas e arrecadação do município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/receita"
+    },
+    "despesas": {
+      "descricao": "Consulta de despesas e pagamentos realizados",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/despesa"
+    },
+    "licitacoes": {
+      "descricao": "Editais, resultados e atas de licitações",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/licitacoes"
+    },
+    "contratos": {
+      "descricao": "Contratos e convênios firmados pelo município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/contratos"
+    },
+    "servidores": {
+      "descricao": "Quadro de servidores e remunerações",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/servidores"
+    },
+    "obras": {
+      "descricao": "Obras e investimentos em andamento",
+      "url": "https://pmsj.obrasgov.com.br/obras-gov-map/#/map"
+    },   
+    "diarias por cargos": {
+      "descricao": "Valores pagos pela prefeitura de mata de são joão em diárias para os servidores",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/valores-diarias"
+    },    
+    "diarias e passagens": {
+      "descricao": "Descrição de funcionários e cargos que receberam diárias e passagens pagas pela prefeitura de mata de são joão.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/diarias"
+    },  
+    "obras paralisadas": {
+      "descricao": "Obras e investimentos que estão paralisados",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/obras-paralisadas"
+    },
+    "frota": {
+      "descricao": "Descrição de veículos, placas, modelos e setores de carros vinculados a prefeitura",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/frota"
+    },
+    "ppa": {
+      "descricao": "Plano Plurianual do município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/ppa"
+    },
+    "ldo": {
+      "descricao": "Lei de Diretrizes Orçamentárias",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/ldo"
+    },
+    "loa": {
+      "descricao": "Lei Orçamentárias",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/loa"
+    },
+    "jugamento das contas": {
+      "descricao": "Julgamento das contas da prefeitura",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/julgamento-das-contas"
+    },
+    "rga": {
+      "descricao": "Relatório de Gestão Anual",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/relatorio-gestao-anual-rga"
+    },
+    "editais de licitacoes": {
+      "descricao": "Lista de editais de licitações aberta pelo município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/relatorio-gestao-anual-rga"
+    },
+    "plano de contratacao anual": {
+      "descricao": "Plano de contratação anual realizado pelo município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/adm-pagina-dinamica?desSessaoSeo=paginadinamica-170520240820301775-Plano-de-Contrata-o-Anual"
+    },
+    "rreo": {
+      "descricao": "Relatório Resumido de Execução Orçamentária - RREO",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/rreo"
+    },
+    "esic": {
+      "descricao": "Sistema Eletrônico de Informação ao Cidadão",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/adm-pagina-dinamica?desSessaoSeo=paginadinamica-070620230817351775-SERVI-O-DE-INFORMA-O-AO-CIDAD-O-SIC"
+    },
+    "ouvidoria": {
+      "descricao": "Central de atendimento ao cidadão. Ouvidoria eletrônica",
+      "url": "https://matadesaojoao.1doc.com.br/b.php?pg=wp/wp&amp;itd=4"
+    },
+    "medicamentos": {
+      "descricao": "Lista de estoque de medicamentos disponíveis no município",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/medicamentos"
+    },
+    "regulacao": {
+      "descricao": "Lista de espera de regulação",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/regulacao"
+    },
+    "saude": {
+      "descricao": "Lista com informações de endereço, telefone e horário de atendimento das unidades de saúde municipais.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/servicos-saude"
+    },
+    "creche": {
+      "descricao": "Lista de espera de creches municipais separadas por nome, bairro, vagas disponíveis, vagas ocupadas e em espera.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/creche"
+    },
+    "educacao": {
+      "descricao": "Lista dos planos municipais educacionais separados por ano.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/plano-municipal-educacao"
+    },
+    "perguntas frequentes": {
+      "descricao": "Nesta seção o cidadão encontra as respostas para as perguntas mais frequentes da sociedade",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/perguntas-frequentes"
+    },
+    "audiencias publicas": {
+      "descricao": "Use a pesquisa para obter informações sobre as Audiências Públicas",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/audiencias-publicas"
+    },
+    "instagram": {
+      "descricao": "Instagram oficial da prefeitura de mata de são joão",
+      "url": "https://www.instagram.com/prefsmatadesaojoao/"
+    },
+    "facebook": {
+      "descricao": "Facebook oficial da prefeitura de mata de são joão",
+      "url": "https://www.facebook.com/PrefMatadeSaoJoao/"
+    },
+    "divida ativa": {
+      "descricao": "A Lista de Devedores, constante da Dívida Ativa, está prevista na Lei Municipal nº 8.460/13 que regulamenta o acesso à informação.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/inscritos-divida-ativa"
+    },
+    "transferencias recebidas - convênios": {
+      "descricao": "Convênios municipais são acordos formais estabelecidos entre o município e outras entidades.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/convenios"
+    },
+    "conselhos": {
+      "descricao": "Lista de conselhos vinculados ao município de mata de são joão.",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/conselhos-municipais"
+    },
+    "transferencias constitucionais": {
+      "descricao": "Informações sobre recursos federais aplicados mediante repasse financeiro da União para os municípios",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/transferencias-constitucionais"
+    },
+    "transferencias estaduais": {
+      "descricao": "Informações sobre recursos estaduais aplicados mediante repasse financeiro do governo da Bahia para os municípios",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/transferencias-estaduais"
+    },
+    "estagiarios": {
+      "descricao": "Lista de estágiário que trabalham na prefeitura de mata de são joão",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/estagiarios"
+    },
+    "leis e atos normativos": {
+      "descricao": "Lista todos os atos normativos amparados na legislação vigente",
+      "url": "https://www.transparencia.matasaojao.ba.gov.br/esic"
+    },
+    "estrutura organizacional": {
+      "descricao": "Secretarias, secretários e competências",
+      "url": "https://transparencia.matadesaojoao.ba.gov.br/estrutura-organizacional"
+    }    
+  },
+  "links_externos": {
+    "lai": {
+      "descricao": "Lei de Acesso à Informação — texto completo",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+    },
+    "lrf": {
+      "descricao": "Lei de Responsabilidade Fiscal — texto completo",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+    },
+    "siconfi": {
+      "descricao": "Consulta de finanças municipais — Tesouro Nacional",
+      "url": "https://siconfi.tesouro.gov.br"
+    },
+    "fnde": {
+      "descricao": "Transferências federais para educação",
+      "url": "https://www.fnde.gov.br/financiamento/transferencias"
+    },
+    "cgu": {
+      "descricao": "Controladoria Geral da União — transparência federal",
+      "url": "https://www.gov.br/cgu"
+    },
+    "tce_ba": {
+      "descricao": "Tribunal de Contas do Estado da Bahia",
+      "url": "https://www.tce.ba.gov.br"
+    },
+    "sagres": {
+      "descricao": "Sistema de acompanhamento gestão recursos — TCE-BA",
+      "url": "https://www.tce.ba.gov.br/sagres"
+    }
+  }
+}
